@@ -11,4 +11,4 @@ Select a motherboard that is compatible with your processor. look at aspects lik
 Depending on the storage device you choose you have to ensure it fits in your case. Also, determine if you want a hard disk drive (HDD) or a solid-state drive (SSD). SSD's are faster, contain no moving parts and are much smaller in size. 
 
 4.Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with? 
-I would take something that most people understand for example a CPU is considered the brain of the computer its where you will find simple instructions to complex operations.
+I would take something like the function of the brain, that most people understand, and explain a CPU is considered the brain of the computer its where you will find simple instructions to complex operations.
