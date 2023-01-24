@@ -1,3 +1,7 @@
+## ## Startup Sequences and BIOS.
+
+## It is important to understand the functions of the startup sequences and how BIOS ensures the computer is ready to be used.
+
 1.What is the BIOS?
 
 BIOS stands for Basic Input Output System and can be referred to as ROMBIOS. BIOS is  a system utility program that's loads the operating system when turned on. It also performs some initial diagnostic tests and initializes the hardware during the booting process.
@@ -16,3 +20,6 @@ CMOS is a small battery powered RAM memory and it holds the user settings and ot
 
 5.What is the CMOS battery? 
 CMOS is referred to as a Real time clock (RTC) and is a non-volatile RAM (NVRAM) because it is powered by the CMOS battery when the system is switched off. This battery allows it to retain stored data. Battery needs to be replaced when it looses power and has an average battery life of five years.
+
+# Things I want to know more about?
+If the CMOS battery dies how long do you have for all stored information to be lost. Or is it embedded so to speak?
