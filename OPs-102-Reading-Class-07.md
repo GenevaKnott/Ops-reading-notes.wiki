@@ -6,7 +6,9 @@
 [SSH Protocol-Secure Remote Login](https://www.ssh.com/academy/ssh/protocol)
 1. What is the Secure Shell (SSH) Protocol?
 
-+SSH is a method for secure remote login from one computer to another. SSH provides alternative options for strong authentication, and protects communications security through encryption.
++ SSH is a method for secure remote login from one computer to another. SSH provides alternative options for strong authentication, and protects communications security through encryption.
++ Secure Shell (SSH) Protocol (port 22) is a secure remote login protocol
++ PuTTy - commonly used GUI for establishing an SSH connection
 
 2. What are the typical uses of the SSH protocol?
 
@@ -35,7 +37,15 @@
 
 5. What is SFTP?
 
-+SFTP is secure file transfer protocol used to secure file transfer.
++ SFTP is secure file transfer protocol used to secure file transfer.
++ Most widely used secure file transfer protocol that runs over SSH
++ Replaced the far less secure FTP (plaint text) and is replacing the less secure FTP/S
++ Easier to configure, protects against password sniffing and MiTM attacks
++ Encrypts data and authenticates server and user
++ SCP Command - file transfer program for SFTP in Linux
+++ scp [-r] file ... [user@]host:[path]
++ Copies one or more files to host
+
 
 [ What is RDP? And How to Use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
